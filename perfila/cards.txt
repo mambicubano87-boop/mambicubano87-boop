@@ -1,0 +1,16 @@
+perfila/hero-light.svg https://perfila-alpha.vercel.app/api/card/hero?user=mambicubano87-boop&theme=washi&mode=light&locale=es&look=comic&name=mambicubano87-boop&roles=%40mambicubano87-boop
+perfila/hero-dark.svg https://perfila-alpha.vercel.app/api/card/hero?user=mambicubano87-boop&theme=washi&mode=dark&locale=es&look=comic&name=mambicubano87-boop&roles=%40mambicubano87-boop
+perfila/dashboard-light.svg https://perfila-alpha.vercel.app/api/card/dashboard?user=mambicubano87-boop&theme=washi&mode=light&locale=es&look=comic
+perfila/dashboard-dark.svg https://perfila-alpha.vercel.app/api/card/dashboard?user=mambicubano87-boop&theme=washi&mode=dark&locale=es&look=comic
+perfila/link-1-light.svg https://perfila-alpha.vercel.app/api/card/link?user=mambicubano87-boop&theme=washi&mode=light&locale=es&look=comic&label=GitHub
+perfila/link-1-dark.svg https://perfila-alpha.vercel.app/api/card/link?user=mambicubano87-boop&theme=washi&mode=dark&locale=es&look=comic&label=GitHub
+perfila/stats-light.svg https://perfila-alpha.vercel.app/api/card/stats?user=mambicubano87-boop&theme=washi&mode=light&locale=es&look=comic
+perfila/stats-dark.svg https://perfila-alpha.vercel.app/api/card/stats?user=mambicubano87-boop&theme=washi&mode=dark&locale=es&look=comic
+perfila/languages-light.svg https://perfila-alpha.vercel.app/api/card/languages?user=mambicubano87-boop&theme=washi&mode=light&locale=es&look=comic
+perfila/languages-dark.svg https://perfila-alpha.vercel.app/api/card/languages?user=mambicubano87-boop&theme=washi&mode=dark&locale=es&look=comic
+perfila/contributions-light.svg https://perfila-alpha.vercel.app/api/card/contribution-wave?user=mambicubano87-boop&theme=washi&mode=light&locale=es&look=comic
+perfila/contributions-dark.svg https://perfila-alpha.vercel.app/api/card/contribution-wave?user=mambicubano87-boop&theme=washi&mode=dark&locale=es&look=comic
+perfila/now-light.svg https://perfila-alpha.vercel.app/api/card/now?user=mambicubano87-boop&theme=washi&mode=light&locale=es&look=comic
+perfila/now-dark.svg https://perfila-alpha.vercel.app/api/card/now?user=mambicubano87-boop&theme=washi&mode=dark&locale=es&look=comic
+perfila/quote-light.svg https://perfila-alpha.vercel.app/api/card/quote?user=mambicubano87-boop&theme=washi&mode=light&locale=es&look=comic
+perfila/quote-dark.svg https://perfila-alpha.vercel.app/api/card/quote?user=mambicubano87-boop&theme=washi&mode=dark&locale=es&look=comic
